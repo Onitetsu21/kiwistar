@@ -1,0 +1,100 @@
+ body {
+            font-family: 'Inter', sans-serif;
+            background-color: #fbf8f3;
+            color: #4a3f35;
+        }
+        .hero-bg {
+            background-image: url('speakeasy-electro-swing-avec-kiwistar-151716-4507936.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        h1, h2, h3, h4, h5, h6, .font-display {
+            font-family: 'Playfair Display', serif;
+            color: #8c2d2d;
+        }
+        .nav-link {
+            transition: color 0.3s, border-color 0.3s;
+            border-bottom: 2px solid transparent;
+        }
+        .nav-link:hover, .nav-link.active-nav-link {
+            color: #d97706;
+            border-bottom-color: #d97706;
+        }
+        .content-section {
+            animation: fadeIn 0.6s ease-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .btn-accent {
+            background-color: #8c2d2d;
+            color: #fbf8f3;
+            transition: background-color 0.3s, transform 0.2s;
+        }
+        .btn-accent:hover {
+            background-color: #7f2828;
+            transform: scale(1.05);
+        }
+        .btn-outline {
+            color: #8c2d2d;
+            border-color: #8c2d2d;
+            transition: background-color 0.3s, color 0.3s;
+        }
+        .btn-outline:hover {
+            background-color: #8c2d2d;
+            color: #fbf8f3;
+        }
+        .card {
+            background-color: #ffffff;
+            border: 1px solid #e7e5e4;
+            border-radius: 0.5rem;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+        }
+        input, textarea {
+            border: 1px solid #d6d3d1;
+            background-color: #ffffff;
+            border-radius: 0.375rem;
+            padding: 0.75rem 1rem;
+            color: #4a3f35;
+            transition: border-color 0.3s, box-shadow 0.3s;
+        }
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: #d97706;
+            box-shadow: 0 0 0 2px rgba(217, 119, 6, 0.2);
+        }
+        .chart-container {
+            position: relative; 
+            width: 100%; 
+            max-width: 600px; 
+            margin-left: auto; 
+            margin-right: auto; 
+            height: 300px; 
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container { 
+                height: 350px; 
+            } 
+        }
+        .lang-toggle {
+            cursor: pointer;
+            font-weight: 600;
+            padding: 0.25rem 0.5rem;
+            border-radius: 0.25rem;
+            transition: background-color 0.3s, color 0.3s;
+        }
+        .lang-toggle.active-lang {
+            background-color: #d97706;
+            color: #fbf8f3;
+        }
+        .lang-toggle:not(.active-lang):hover {
+            background-color: #f3f0ec;
+        }

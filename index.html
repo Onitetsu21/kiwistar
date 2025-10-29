@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DJ Kiwistar - Press Kit Officiel</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+    
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="antialiased">
+
+    <!-- Chosen Palette: Rétro-Moderne (BG: #fbf8f3, Text: #4a3f35, Headings: #8c2d2d, Accent: #d97706) -->
+    <!-- Application Structure Plan: SPA avec navigation par onglets (Accueil, Bio, Musique, Vidéos, Booking, Contact/Presse). Structure modifiée pour cibler les demandes de booking avec 3 sections spécifiques (Festivals, Thématique, Sur Mesure). Ajout d'une page Vidéos dédiée. Ajout d'une fonctionnalité multi-langue (FR/EN) pour répondre aux besoins du client. -->
+    <!-- Visualization & Content Choices: Le contenu de Kiwistar est remplacé par le contenu du PDF et les nouvelles sections. Objectif: Informer/Organiser. Présentation: Sections HTML masquées/affichées via JS. Interaction: Clics sur la navigation. Objectif: Filtrer/Qualifier. Présentation: Nouvelle page Booking avec 3 sections de texte ciblées. Objectif: Engager. Présentation: Liens sociaux, embeds, galerie de vidéos et d'images réelles (fournies par l'utilisateur). Objectif: Fonctionnalité. Présentation: Sélecteur de langue (FR/EN) avec JS pour mises à jour dynamiques du contenu. -->
+    <!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
+
+    <header class="bg-white/80 backdrop-blur-md sticky top-0 z-50 w-full shadow-sm border-b border-stone-200">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#accueil" class="text-3xl font-bold text-stone-900 nav-link font-display" data-target="accueil">
+                KIWISTAR
+            </a>
+            
+            <div class="hidden md:flex space-x-6 lg:space-x-8 items-center">
+                <a href="#accueil" class="nav-link font-semibold text-stone-700 active-nav-link" data-target="accueil" data-lang-key="nav.accueil">Accueil</a>
+                <a href="#bio" class="nav-link font-semibold text-stone-700" data-target="bio" data-lang-key="nav.bio">Bio</a>
+                <a href="#musique" class="nav-link font-semibold text-stone-700" data-target="musique" data-lang-key="nav.musique">Musique</a>
+                <a href="#videos" class="nav-link font-semibold text-stone-700" data-target="videos" data-lang-key="nav.videos">Vidéos</a>
+                <a href="#booking" class="nav-link font-semibold text-stone-700" data-target="booking" data-lang-key="nav.booking">Booking</a>
+                <a href="#contact" class="nav-link font-semibold text-stone-700" data-target="contact" data-lang-key="nav.contact">Contact/Presse</a>
+                
+                <div class="flex space-x-1 ml-4 bg-stone-100 p-1 rounded-md">
+                    <span id="lang-fr" class="lang-toggle active-lang">FR</span>
+                    <span id="lang-en" class="lang-toggle">EN</span>
+                </div>
+            </div>
+
+            <button id="mobile-menu-button" class="md:hidden text-2xl text-stone-800">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+        
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg absolute top-full left-0 w-full">
+            <a href="#accueil" class="block nav-link text-center py-3 px-6 text-stone-700 font-semibold" data-target="accueil" data-lang-key="nav.accueil">Accueil</a>
+            <a href="#bio" class="block nav-link text-center py-3 px-6 text-stone-700 font-semibold" data-target="bio" data-lang-key="nav.bio">Bio</a>
+            <a href="#musique" class="block nav-link text-center py-3 px-6 text-stone-700 font-semibold" data-target="musique" data-lang-key="nav.musique">Musique</a>
+            <a href="#videos" class="block nav-link text-center py-3 px-6 text-stone-700 font-semibold" data-target="videos" data-lang-key="nav.videos">Vidéos</a>
+            <a href="#booking" class="block nav-link text-center py-3 px-6 text-stone-700 font-semibold" data-target="booking" data-lang-key="nav.booking">Booking</a>
+            <a href="#contact" class="block nav-link text-center py-3 px-6 text-stone-700 font-semibold" data-target="contact" data-lang-key="nav.contact">Contact/Presse</a>
+            <div class="flex justify-center space-x-2 my-2">
+                <span id="lang-fr-mob" class="lang-toggle active-lang">FR</span>
+                <span id="lang-en-mob" class="lang-toggle">EN</span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="accueil" class="content-section hero-bg h-[calc(100vh-69px)] flex items-center justify-center text-center text-white">
+            <div class="bg-black/60 p-12 rounded-lg backdrop-blur-sm">
+                <h1 class="text-6xl md:text-8xl font-black uppercase tracking-wider font-display">KIWISTAR</h1>
+                <p class="text-xl md:text-3xl font-light mt-4 text-stone-200" data-lang-key="home.subtitle">
+                    Électro Swing <span class="text-amber-400 mx-2">/</span> Bass Music <span class="text-amber-400 mx-2">/</span> Global Beats
+                </p>
+                <div class="flex justify-center space-x-6 mt-10">
+                    <a href="http://www.soundcloud.com/kiwistar" target="_blank" rel="noopener noreferrer" class="text-4xl text-stone-200 hover:text-amber-400 transition-colors">
+                        <i class="fab fa-soundcloud"></i>
+                    </a>
+                    <a href="http://www.facebook.com/DJKiwistar" target="_blank" rel="noopener noreferrer" class="text-4xl text-stone-200 hover:text-amber-400 transition-colors">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                    <a href="https://www.instagram.com/kiwistardj" target="_blank" rel="noopener noreferrer" class="text-4xl text-stone-200 hover:text-amber-400 transition-colors">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="http://open.spotify.com/artist/5RXohsHBWjyX3tH95vZjE0" target="_blank" rel="noopener noreferrer" class="text-4xl text-stone-200 hover:text-amber-400 transition-colors">
+                        <i class="fab fa-spotify"></i>
+                    </a>
+                    <a href="https://www.youtube.com/watch?v=S5HwZN332k8" target="_blank" rel="noopener noreferrer" class="text-4xl text-stone-200 hover:text-amber-400 transition-colors">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="bio" class="content-section hidden py-20 lg:py-32">
+            <div class="container mx-auto px-6">
+                <h2 class="text-4xl lg:text-5xl font-bold text-center mb-16" data-lang-key="bio.title">Biographie</h2>
+                <div class="flex flex-col md:flex-row-reverse gap-12 lg:gap-16 items-center">
+                    <div class="md:w-2/3">
+                        <p class="text-lg text-stone-700 leading-relaxed mb-6" data-lang-key="bio.p1">
+                            Reconnu dans le milieu électro swing partout dans le monde, Kiwistar est devenu un des actes majeurs du genre, allant jusqu'à remporter l'Électro swing award du meilleur Dj electro swing du monde en 2011. En tant que Compositeur, il a produit la track Swing As Fuck, devenu une référence en Electro Swing et playlistée par de nombreux Dj's partout dans le monde.
+                        </p>
+                        <p class="text-lg text-stone-700 leading-relaxed mb-6" data-lang-key="bio.p2">
+                            Ces tracks en solo ou en coproduction avec de nombreux Artistes comme Flechette ou Red Oak, et ses remixs de Caro Emerald ou Bart & Baker lui ont permis d'acquerir une notoriété Internationale, lui permettant de poser ses platines sur 4 continents.
+                        </p>
+                        <p class="text-lg text-stone-700 leading-relaxed mb-6" data-lang-key="bio.p3">
+                            A travers l'Europe, l'Amérique l'Asie et l'Afrique dans divers clubs et festivals comme Boomtown la Fête de l'Humanité le Sulafest ou le Beats for Love aux cotés d'artistes comme Fat Boy Slim, Parov Stelar ou Caravan Palace, Kiwistar dégage une énergie hors du commun sur Scène, faisant de chacun de ses concerts une experience unique et mémorable.
+                        </p>
+                    </div>
+                    <div class="md:w-1/3 w-full">
+                        <div class="card overflow-hidden">
+                            <img src="DSC06556.jpg" alt="Photo de Kiwistar" class="w-full h-auto object-cover">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="musique" class="content-section hidden py-20 lg:py-32" style="background-color: #f3f0ec;">
+            <div class="container mx-auto px-6">
+                <h2 class="text-4xl lg:text-5xl font-bold text-center mb-16" data-lang-key="music.title">Musique</h2>
+                <p class="text-xl text-center text-stone-700 max-w-3xl mx-auto mb-16" data-lang-key="music.intro">
+                    Découvrez une sélection de mixes, productions originales et collaborations. Des vibes swing aux bangers bass music, voici mon univers sonore.
+                </p>
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                    <div class="card p-4">
+                        <h3 class="text-2xl font-bold text-stone-800 mb-4 px-2" data-lang-key="music.soundcloud">Mixes (SoundCloud)</h3>
+                        <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay"
+                            src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/users/156653&color=%238c2d2d&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true">
+                        </iframe>
+                    </div>
+                    <div class="card p-4">
+                        <h3 class="text-2xl font-bold text-stone-800 mb-4 px-2" data-lang-key="music.spotify">Productions (Spotify)</h3>
+                        <iframe style="border-radius:12px" 
+                            src="https://open.spotify.com/embed/artist/5RXohsHBWjyX3tH95vZjE0?utm_source=generator&theme=0" 
+                            width="100%" height="300" frameBorder="0" allowfullscreen="" 
+                            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="videos" class="content-section hidden py-20 lg:py-32">
+            <div class="container mx-auto px-6">
+                <h2 class="text-4xl lg:text-5xl font-bold text-center mb-16" data-lang-key="videos.title">Vidéos</h2>
+                <p class="text-xl text-center text-stone-700 max-w-3xl mx-auto mb-16" data-lang-key="videos.intro">
+                    Clips, live reports et aftermovies pour capturer l'énergie sur scène.
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="card p-4">
+                        <h3 class="text-2xl font-bold text-stone-800 mb-4 px-2" data-lang-key="videos.clip1_title">Clip Officiel: Swing as Fuck</h3>
+                        <div class="aspect-w-16 aspect-h-9">
+                            <iframe src="https://www.youtube.com/embed/S5HwZN332k8" 
+                                title="YouTube video player" frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                            </iframe>
+                        </div>
+                    </div>
+                    <div class="card p-4">
+                        <h3 class="text-2xl font-bold text-stone-800 mb-4 px-2" data-lang-key="videos.clip2_title">Live & Aftermovies</h3>
+                        <div class="aspect-w-16 aspect-h-9">
+                            <iframe src="https://www.youtube.com/embed/videoseries?list=PLmY-FXt0S9Vz7J_bT-q-T-j-m-8-g" 
+                                title="YouTube video player" frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="booking" class="content-section hidden py-20 lg:py-32" style="background-color: #f3f0ec;">
+            <div class="container mx-auto px-6 max-w-5xl">
+                <h2 class="text-4xl lg:text-5xl font-bold text-center mb-16" data-lang-key="booking.title">Booking / Prestations</h2>
+                <p class="text-xl text-center text-stone-700 max-w-3xl mx-auto mb-16" data-lang-key="booking.intro">
+                    Mon univers musical se décline en plusieurs facettes, adaptées à différents types d'événements.
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    
+                    <div class="card p-6 text-center">
+                        <img src="18623332_10155371737483466_5155281089850548825_o.jpg" alt="Festivals & Clubs" class="w-full h-48 object-cover rounded-md mb-6">
+                        <h3 class="text-2xl font-bold mb-4" data-lang-key="booking.s1_title">FESTIVALS & CLUBS</h3>
+                        <p class="text-stone-700" data-lang-key="booking.s1_text">
+                            Ici, on parle d'énergie, de D&B Swing, de mon son "punchy" capable de faire danser des milliers de personnes. L'expérience des grosses scènes pour un maximum d'impact.
+                        </p>
+                    </div>
+                    
+                    <div class="card p-6 text-center">
+                        <img src="speakeasy-electro-swing-avec-kiwistar-151716-4507936.jpg" alt="Événementiel Thématique" class="w-full h-48 object-cover rounded-md mb-6">
+                        <h3 class="text-2xl font-bold mb-4" data-lang-key="booking.s2_title">ÉVÉNEMENTIEL THÉMATIQUE</h3>
+                        <p class="text-stone-700" data-lang-key="booking.s2_text">
+                            Ma facette "classe". Idéal pour les soirées "Années 20", les bars à cocktails, les salons et les événements d'entreprise qui cherchent une touche "Gatsby" unique.
+                        </p>
+                    </div>
+                    
+                    <div class="card p-6 text-center">
+                        <img src="DSC06539.jpg" alt="Projets sur Mesure" class="w-full h-48 object-cover rounded-md mb-6">
+                        <h3 class="text-2xl font-bold mb-4" data-lang-key="booking.s3_title">PROJETS SUR MESURE</h3>
+                        <p class="text-stone-700" data-lang-key="booking.s3_text">
+                            Vous organisez un mariage 100% electro-swing ? Un événement privé au thème 'Peaky Blinders' ? J'étudie toutes les propositions créatives qui sortent de l'ordinaire. Parlons-en !
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="content-section hidden py-20 lg:py-32">
+            <div class="container mx-auto px-6">
+                <h2 class="text-4xl lg:text-5xl font-bold text-center mb-16" data-lang-key="contact.title">Contact & Presse (EPK)</h2>
+                <p class="text-xl text-center text-stone-700 max-w-3xl mx-auto mb-16" data-lang-key="contact.intro">
+                    Pour toute demande de booking, presse, ou pour télécharger le kit média complet.
+                </p>
+
+                <div class="text-center mb-16">
+                    <a href="Michel Parey - Press Kit.pdf" download="Kiwistar - Press Kit.pdf" class="btn-accent text-lg font-semibold py-4 px-10 rounded-full inline-flex items-center">
+                        <i class="fas fa-download mr-3"></i>
+                        <span data-lang-key="contact.download_btn">Télécharger le Press Kit (.pdf)</span>
+                    </a>
+                </div>
+
+                <div class="max-w-5xl mx-auto">
+                    <h3 class="text-3xl font-bold text-amber-600 mb-8" data-lang-key="contact.photos_title">Photos de Presse HD</h3>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-16">
+                        <div class="card overflow-hidden">
+                            <a href="DSC06539.jpg" target="_blank"><img src="DSC06539.jpg" alt="Photo de presse 1" class="w-full h-auto object-cover"></a>
+                        </div>
+                        <div class="card overflow-hidden">
+                            <a href="DSC06556.jpg" target="_blank"><img src="DSC06556.jpg" alt="Photo de presse 2" class="w-full h-auto object-cover"></a>
+                        </div>
+                        <div class="card overflow-hidden">
+                            <a href="speakeasy-electro-swing-avec-kiwistar-151716-4507936.jpg" target="_blank"><img src="speakeasy-electro-swing-avec-kiwistar-151716-4507936.jpg" alt="Photo de presse 3" class="w-full h-auto object-cover"></a>
+                        </div>
+                        <div class="card overflow-hidden">
+                            <a href="18623332_10155371737483466_5155281089850548825_o.jpg" target="_blank"><img src="18623332_10155371737483466_5155281089850548825_o.jpg" alt="Photo de presse 4" class="w-full h-auto object-cover"></a>
+                        </div>
+                    </div>
+
+                    <h3 class="text-3xl font-bold text-amber-600 mb-8" data-lang-key="contact.flyers_title">Archives (Affiches & Flyers)</h3>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-16">
+                        <div class="card overflow-hidden">
+                            <a href="19601260_1603827886316252_8195855045021695907_n.jpg" target="_blank"><img src="19601260_1603827886316252_8195855045021695907_n.jpg" alt="Affiche Beats for Love" class="w-full h-auto object-cover"></a>
+                        </div>
+                        <div class="card overflow-hidden">
+                            <a href="12308202_1084507518248294_5454004037198928668_o.jpg" target="_blank"><img src="12308202_1084507518248294_5454004037198928668_o.jpg" alt="Affiche Electro Swing Club" class="w-full h-auto object-cover"></a>
+                        </div>
+                        <div class="card overflow-hidden">
+                            <a href="10273392_923388607693520_5034488001599509216_o.jpg" target="_blank"><img src="10273392_923388607693520_5034488001599509216_o.jpg" alt="Affiche Drum Station" class="w-full h-auto object-cover"></a>
+                        </div>
+                        <div class="card overflow-hidden">
+                            <a href="11070208_1047975941883909_3927646969535128634_n.jpg" target="_blank"><img src="11070208_1047975941883909_3927646969535128634_n.jpg" alt="Affiche Back to the Future" class="w-full h-auto object-cover"></a>
+                        </div>
+                    </div>
+
+                    <h3 class="text-3xl font-bold text-amber-600 mb-8" data-lang-key="contact.form_title">Formulaire de contact</h3>
+                    <div class="card p-8 md:p-12">
+                        <form action="#" method="POST" class="space-y-6">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                                <div>
+                                    <label for="name" class="block text-sm font-semibold text-stone-700 mb-2" data-lang-key="contact.form_name">Votre Nom</label>
+                                    <input type="text" id="name" name="name" required class="w-full">
+                                </div>
+                                <div>
+                                    <label for="email" class="block text-sm font-semibold text-stone-700 mb-2" data-lang-key="contact.form_email">Votre Email</label>
+                                    <input type="email" id="email" name="email" required class="w-full">
+                                </div>
+                            </div>
+                            <div>
+                                <label for="event_type" class="block text-sm font-semibold text-stone-700 mb-2" data-lang-key="contact.form_event">Type d'événement</label>
+                                <input type="text" id="event_type" name="event_type" class="w-full" data-lang-key="contact.form_event_placeholder" placeholder="Festival, Club, Événementiel, Projet sur mesure...">
+                            </div>
+                            <div>
+                                <label for="message" class="block text-sm font-semibold text-stone-700 mb-2" data-lang-key="contact.form_message">Message</label>
+                                <textarea id="message" name="message" rows="6" required class="w-full"></textarea>
+                            </div>
+                            <div class="text-center">
+                                <button type="submit" class="btn-accent text-lg font-semibold py-3 px-10 rounded-full">
+                                    <span data-lang-key="contact.form_submit">Envoyer la demande</span>
+                                </button>
+                            </div>
+                        </form>
+                        <div class="text-center mt-10">
+                            <p class="text-stone-700" data-lang-key="contact.form_alt">Pour toute autre demande :</p>
+                            <a href="mailto:booking@kiwistar.com" class="text-amber-600 font-semibold text-lg hover:underline">
+                                booking@kiwistar.com
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-stone-800 text-stone-300 py-12">
+        <div class="container mx-auto px-6 text-center">
+            <div class="flex justify-center space-x-6 mb-6">
+                <a href="http://www.soundcloud.com/kiwistar" target="_blank" rel="noopener noreferrer" class="text-2xl hover:text-amber-400 transition-colors">
+                    <i class="fab fa-soundcloud"></i>
+                </a>
+                <a href="http://www.facebook.com/DJKiwistar" target="_blank" rel="noopener noreferrer" class="text-2xl hover:text-amber-400 transition-colors">
+                    <i class="fab fa-facebook"></i>
+                </a>
+                <a href="https://www.instagram.com/kiwistardj" target="_blank" rel="noopener noreferrer" class="text-2xl hover:text-amber-400 transition-colors">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="http://open.spotify.com/artist/5RXohsHBWjyX3tH95vZjE0" target="_blank" rel="noopener noreferrer" class="text-2xl hover:text-amber-400 transition-colors">
+                    <i class="fab fa-spotify"></i>
+                </a>
+                <a href="https://www.youtube.com/watch?v=S5HwZN332k8" target="_blank" rel="noopener noreferrer" class="text-2xl hover:text-amber-400 transition-colors">
+                    <i class="fab fa-youtube"></i>
+                </a>
+            </div>
+            <p>&copy; <span id="current-year"></span> Kiwistar. Tous droits réservés.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
+
